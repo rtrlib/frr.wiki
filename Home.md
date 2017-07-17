@@ -9,8 +9,7 @@ The group with the lowest preference is the *active* group. The other group are 
 If the active group fulfils these conditions, it will be marked as inactive and the group with the next lowest
 preference will become the new active group:
 
-1. blub
-2. bla
-3. etc
+1. if the active group has no longer the state *established*
+
 
 Once a group becomes active, RTRlib will attempt to connect and synchronize will *all* cache servers in this group.
